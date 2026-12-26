@@ -2,13 +2,13 @@
 
 An Add On for LUNA with a channel rack, piano roll, sample editor, take comping and a console-style mixer, all in one window inside your session.
 
-**Made by Delon** · Version 1.0.1 · Needs LUNA 3.1.2 or later
+**Made by Delon** · Version 1.1.2 · Needs LUNA 3.1.2 or later
 
 > Step Sequencer is an independent project and is not affiliated with, endorsed by or sponsored by Solid State Logic, AMS Neve, Universal Audio, Waves, Plugin Alliance, Image-Line, Ableton or Apple. All product names and trademarks belong to their respective owners and are used only to identify compatible plug-ins.
 
 ## Install
 
-1. Download `Step Sequencer v1.0.1.lunaaddon`.
+1. Download `Step Sequencer v1.1.2.lunaaddon`.
 2. Open it with LUNA.
 3. In LUNA, choose **Add Ons > Windows > Step Sequencer**.
 
@@ -81,6 +81,7 @@ It shows while a session is open. Use the switch in the Add On's header to dock 
 - The knobs and buttons control the channel-strip plug-in you have installed, and adapt to it.
 - VU meters, a live EQ curve, and a purple **CLIP GAIN** knob for the level going into the strip.
 - Fader meters turn yellow near clipping and red when clipping.
+- **CLASSIC LOOK** gives every strip and the G BUS dark grey panels, black needle meters and lit buttons. Press it again to turn it off. It also sets the knobs out in two staggered columns with stepped lines between the sections, and frames the G BUS. It changes the look and layout, not what the controls do.
 - **G BUS** adds a glue-compressor strip that channels can be sent to.
 - **MULTI-OUT → INSERTS** gives every channel its own bus.
 
@@ -148,6 +149,26 @@ Use ⌘ instead of Ctrl, and Option instead of Alt, on a computer that has those
 - **Testing:** this version was tested on a simulated LUNA engine, which has no real audio or plug-ins. Try recording and console control in a scratch session first.
 
 ## Changes
+
+### 1.1.2
+
+- Classic Look: the controls are laid out and divided like a classic console channel. Gain and frequency knobs stand staggered in two columns, stepped white lines separate the sections and bands, EQ TYPE sits in the middle of the equaliser, and the compressor, gate and EQ switches are tall lit IN buttons at the bottom of their sections. The G BUS is a framed panel with its knobs in pairs and one large COMP ON button. The normal look keeps its layout, and every control does the same in both.
+- Fixed: switching the EQ in or out moved everything below the EQ display, so a second click could miss the button.
+- A strip now also redraws when its plug-in is loaded again with the same controls.
+
+### 1.1.1
+
+- Classic Look: larger flat knob caps with a slim, notched metal side in place of the wide ribbed one.
+- Fixed: a dark disc under the G BUS knobs.
+
+### 1.1.0
+
+- New console knobs with flat color caps and a dotted scale, in the same colors as before.
+- Vintage pointer and double knobs on the preamp and EQ strip, whichever plug-in it uses. The high-pass filter has its own knob.
+- New metal faders, with the meter still beside them.
+- New **CLASSIC LOOK** button for the whole console and the G BUS.
+- Fixed: the preamp and EQ strip's background stopped short on tall strips.
+- Fixed: switching sessions with the Mix open could freeze the live EQ curves.
 
 ### 1.0.1
 
