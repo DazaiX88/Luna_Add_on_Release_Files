@@ -2,13 +2,15 @@
 
 An Add On for LUNA with a channel rack, piano roll, sample editor, take comping and a console-style mixer, all in one window inside your session.
 
-**Made by Delon** · Version 1.1.2 · Needs LUNA 3.1.2 or later
+**Made by Delon** · Version 1.1.3 · Needs LUNA 3.1.2 or later
 
 > Step Sequencer is an independent project and is not affiliated with, endorsed by or sponsored by Solid State Logic, AMS Neve, Universal Audio, Waves, Plugin Alliance, Image-Line, Ableton or Apple. All product names and trademarks belong to their respective owners and are used only to identify compatible plug-ins.
 
 ## Install
-[Download Latest Add-on] (https://github.com/DazaiX88/Luna_Add_on_Release_Files/releases/latest/)
-1. Download `Step Sequencer v1.1.2.lunaaddon`.
+
+[Download Latest Add-on](https://github.com/DazaiX88/Luna_Add_on_Release_Files/releases/latest)
+
+1. Download `Step Sequencer v1.1.3.lunaaddon`.
 2. Open it with LUNA.
 3. In LUNA, choose **Add Ons > Windows > Step Sequencer**.
 
@@ -149,6 +151,10 @@ Use ⌘ instead of Ctrl, and Option instead of Alt, on a computer that has those
 - **Testing:** this version was tested on a simulated LUNA engine, which has no real audio or plug-ins. Try recording and console control in a scratch session first.
 
 ## Changes
+
+### 1.1.3
+
+- New release number only. Every feature works the same as in 1.1.2.
 
 ### 1.1.2
 
