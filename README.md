@@ -7,7 +7,7 @@ An Add On for LUNA with a channel rack, piano roll, sample editor, take comping 
 > Step Sequencer is an independent project and is not affiliated with, endorsed by or sponsored by Solid State Logic, AMS Neve, Universal Audio, Waves, Plugin Alliance, Image-Line, Ableton or Apple. All product names and trademarks belong to their respective owners and are used only to identify compatible plug-ins.
 
 ## Install
-
+[Download Latest Release](https://github.com)
 1. Download `Step Sequencer v1.1.2.lunaaddon`.
 2. Open it with LUNA.
 3. In LUNA, choose **Add Ons > Windows > Step Sequencer**.
